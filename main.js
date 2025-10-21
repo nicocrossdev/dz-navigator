@@ -5,6 +5,6 @@ const positionLong = 7;
 
 function calculateDistance(addressLat, addressLong, positionLat, positionLong) {
   return Math.sqrt(
-    (addressLong - addressLat) ** 2 + (positionLong - positionLat) ** 2
+    (addressLat - positionLat) ** 2 + (addressLong - positionLong) ** 2
   );
 }
